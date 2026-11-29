@@ -1,13 +1,22 @@
 {
   "portal": {
-    "tag": "portal-v20261122.111152",
-    "releasedAt": "2026-11-22",
+    "tag": "portal-v20261129.150343",
+    "releasedAt": "2026-11-29",
     "notes": [
-      "Cancel an onboarding from the Customers list: the portal asks first, the invitation link stops working, and an approval that arrives afterwards connects nothing.",
-      "Signing in from a new browser no longer brings back the welcome window, and dropdown lists inside windows open on top of them.",
-      "On laptop-size screens the customer Overview puts Connections beside Open cases, and the demo uses plain English sample names."
+      "Conditional Access now shows every policy hygiene check beside Findings over time, for all customers and for each customer. A check filters the table to its findings, and the chart's legend turns lines on and off, several at a time.",
+      "The customer picker keeps you in the area you are in, so picking a customer from Azure opens that customer's Azure page. How to fix is now a card of its own under each finding.",
+      "Help's guides for connecting Entra ID and Azure follow the invitation Basewiser sends for you, step by step. On the Customers list, Findings and Alerts sit side by side."
     ],
     "history": [
+      {
+        "tag": "portal-v20261129.150343",
+        "releasedAt": "2026-11-29",
+        "notes": [
+          "Conditional Access now shows every policy hygiene check beside Findings over time, for all customers and for each customer. A check filters the table to its findings, and the chart's legend turns lines on and off, several at a time.",
+          "The customer picker keeps you in the area you are in, so picking a customer from Azure opens that customer's Azure page. How to fix is now a card of its own under each finding.",
+          "Help's guides for connecting Entra ID and Azure follow the invitation Basewiser sends for you, step by step. On the Customers list, Findings and Alerts sit side by side."
+        ]
+      },
       {
         "tag": "portal-v20261122.111152",
         "releasedAt": "2026-11-22",
