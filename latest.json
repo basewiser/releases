@@ -1,13 +1,20 @@
 {
   "portal": {
-    "tag": "portal-v20261129.150343",
-    "releasedAt": "2026-11-29",
+    "tag": "portal-v20261201.141151",
+    "releasedAt": "2026-12-01",
     "notes": [
-      "Conditional Access now shows every policy hygiene check beside Findings over time, for all customers and for each customer. A check filters the table to its findings, and the chart's legend turns lines on and off, several at a time.",
-      "The customer picker keeps you in the area you are in, so picking a customer from Azure opens that customer's Azure page. How to fix is now a card of its own under each finding.",
-      "Help's guides for connecting Entra ID and Azure follow the invitation Basewiser sends for you, step by step. On the Customers list, Findings and Alerts sit side by side."
+      "Help's Start to finish guide has a new step, Add your team: only members of the Basewiser Operators group in your Entra ID can open the portal, and it says how to add a colleague. The same answer is under the questions, in the Help window on Settings and Billing, and at the end of the tour.",
+      "The answer on removing the portal now says that a Global Administrator can run the removal: when your own Azure roles are not enough, it offers elevated access for the run and turns it off again at the end."
     ],
     "history": [
+      {
+        "tag": "portal-v20261201.141151",
+        "releasedAt": "2026-12-01",
+        "notes": [
+          "Help's Start to finish guide has a new step, Add your team: only members of the Basewiser Operators group in your Entra ID can open the portal, and it says how to add a colleague. The same answer is under the questions, in the Help window on Settings and Billing, and at the end of the tour.",
+          "The answer on removing the portal now says that a Global Administrator can run the removal: when your own Azure roles are not enough, it offers elevated access for the run and turns it off again at the end."
+        ]
+      },
       {
         "tag": "portal-v20261129.150343",
         "releasedAt": "2026-11-29",
