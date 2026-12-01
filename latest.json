@@ -1,12 +1,20 @@
 {
   "portal": {
-    "tag": "portal-v20261201.141151",
+    "tag": "portal-v20261201.182159",
     "releasedAt": "2026-12-01",
     "notes": [
-      "Help's Start to finish guide has a new step, Add your team: only members of the Basewiser Operators group in your Entra ID can open the portal, and it says how to add a colleague. The same answer is under the questions, in the Help window on Settings and Billing, and at the end of the tour.",
-      "The answer on removing the portal now says that a Global Administrator can run the removal: when your own Azure roles are not enough, it offers elevated access for the run and turns it off again at the end."
+      "On lists such as Customers and the Inbox, the message shown when the list is empty no longer draws a second rounded box inside the list's frame.",
+      "Every message that says there is no data now looks the same. A green check means good news, such as no open cases or no drift. A grey dash means nothing has arrived yet or nothing matches your filters. An amber warning means the data could not be read."
     ],
     "history": [
+      {
+        "tag": "portal-v20261201.182159",
+        "releasedAt": "2026-12-01",
+        "notes": [
+          "On lists such as Customers and the Inbox, the message shown when the list is empty no longer draws a second rounded box inside the list's frame.",
+          "Every message that says there is no data now looks the same. A green check means good news, such as no open cases or no drift. A grey dash means nothing has arrived yet or nothing matches your filters. An amber warning means the data could not be read."
+        ]
+      },
       {
         "tag": "portal-v20261201.141151",
         "releasedAt": "2026-12-01",
