@@ -1,13 +1,18 @@
 {
   "portal": {
-    "tag": "portal-v20261203.155619",
+    "tag": "portal-v20261203.210138",
     "releasedAt": "2026-12-03",
     "notes": [
-      "Until setup is finished, the welcome window comes back each time the portal is opened and shows only the steps that are left. On an install that is set up, each operator still sees it once.",
-      "A banner says when the Basewiser app is not set up, so you know before you invite a customer. It goes away once the app is set up.",
-      "The Connect step for a new customer is laid out as named rows: Azure access, approving it yourself, then the invitation. Where Basewiser cannot send the invitation, copying the link and code is a button."
+      "An invitation sent more than an hour after you signed in is no longer refused. The portal renews your Microsoft sign-in before it sends."
     ],
     "history": [
+      {
+        "tag": "portal-v20261203.210138",
+        "releasedAt": "2026-12-03",
+        "notes": [
+          "An invitation sent more than an hour after you signed in is no longer refused. The portal renews your Microsoft sign-in before it sends."
+        ]
+      },
       {
         "tag": "portal-v20261203.155619",
         "releasedAt": "2026-12-03",
@@ -518,13 +523,21 @@
     ]
   },
   "backend": {
-    "tag": "backend-v20261122.111152",
-    "releasedAt": "2026-11-22",
+    "tag": "backend-v20261203.210138",
+    "releasedAt": "2026-12-03",
     "notes": [
-      "Update the backend with this portal: an approval that arrives after you cancelled the onboarding connects nothing, for Entra ID and Azure.",
-      "The invitation preview matches the email Basewiser sends: your company's name leads the subject."
+      "When an invitation could not be sent, you can try again at once and the message says what was wrong. The one-minute wait applies only after an invitation that was sent, or may have been.",
+      "When your Microsoft sign-in cannot be confirmed, the message says to sign out and in again."
     ],
     "history": [
+      {
+        "tag": "backend-v20261203.210138",
+        "releasedAt": "2026-12-03",
+        "notes": [
+          "When an invitation could not be sent, you can try again at once and the message says what was wrong. The one-minute wait applies only after an invitation that was sent, or may have been.",
+          "When your Microsoft sign-in cannot be confirmed, the message says to sign out and in again."
+        ]
+      },
       {
         "tag": "backend-v20261122.111152",
         "releasedAt": "2026-11-22",
