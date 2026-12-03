@@ -1,12 +1,22 @@
 {
   "portal": {
-    "tag": "portal-v20261201.182159",
-    "releasedAt": "2026-12-01",
+    "tag": "portal-v20261203.155619",
+    "releasedAt": "2026-12-03",
     "notes": [
-      "On lists such as Customers and the Inbox, the message shown when the list is empty no longer draws a second rounded box inside the list's frame.",
-      "Every message that says there is no data now looks the same. A green check means good news, such as no open cases or no drift. A grey dash means nothing has arrived yet or nothing matches your filters. An amber warning means the data could not be read."
+      "Until setup is finished, the welcome window comes back each time the portal is opened and shows only the steps that are left. On an install that is set up, each operator still sees it once.",
+      "A banner says when the Basewiser app is not set up, so you know before you invite a customer. It goes away once the app is set up.",
+      "The Connect step for a new customer is laid out as named rows: Azure access, approving it yourself, then the invitation. Where Basewiser cannot send the invitation, copying the link and code is a button."
     ],
     "history": [
+      {
+        "tag": "portal-v20261203.155619",
+        "releasedAt": "2026-12-03",
+        "notes": [
+          "Until setup is finished, the welcome window comes back each time the portal is opened and shows only the steps that are left. On an install that is set up, each operator still sees it once.",
+          "A banner says when the Basewiser app is not set up, so you know before you invite a customer. It goes away once the app is set up.",
+          "The Connect step for a new customer is laid out as named rows: Azure access, approving it yourself, then the invitation. Where Basewiser cannot send the invitation, copying the link and code is a button."
+        ]
+      },
       {
         "tag": "portal-v20261201.182159",
         "releasedAt": "2026-12-01",
