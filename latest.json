@@ -1,11 +1,18 @@
 {
   "portal": {
-    "tag": "portal-v20261203.210138",
+    "tag": "portal-v20261203.214421",
     "releasedAt": "2026-12-03",
     "notes": [
-      "An invitation sent more than an hour after you signed in is no longer refused. The portal renews your Microsoft sign-in before it sends."
+      "A newly created invitation no longer shows an earlier attempt that was not sent. Earlier attempts that were sent, or may have been, are still shown."
     ],
     "history": [
+      {
+        "tag": "portal-v20261203.214421",
+        "releasedAt": "2026-12-03",
+        "notes": [
+          "A newly created invitation no longer shows an earlier attempt that was not sent. Earlier attempts that were sent, or may have been, are still shown."
+        ]
+      },
       {
         "tag": "portal-v20261203.210138",
         "releasedAt": "2026-12-03",
